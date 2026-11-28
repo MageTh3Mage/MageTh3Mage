@@ -30,7 +30,7 @@
 
 **Game internals & real-time vision**
 - Reversed an NVIDIA driver to draw arbitrary graphics on screen via memory writes
-- Built a real-time computer-vision aim assist: YOLO detection running on CUDA and TensorRT, optimized close to the hardware's theoretical limit
+- Built a real-time computer-vision aim assist: YOLO detection running on CUDA and TensorRT, maximally optimized close to nearly 800 FPS.
 
 ## Currently working on
 
