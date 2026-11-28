@@ -21,7 +21,7 @@
 **Firmware & hardware**
 - Dumped firmware from real devices over JTAG and UART
 - Fully reversed the firmware of my MCHOSE mouse, bypassed its security, and flashed my own custom firmware
-- Soldering and board-level work, plus ESP32, Arduino, and Raspberry Pi projects (including an ESP32 board with an LCD)
+- Soldering and board-level work, plus ESP32, Arduino, and Raspberry Pi projects
 
 **Low-level systems (x64)**
 - BIOS, SMM, DXE, and EFI
