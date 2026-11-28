@@ -1,5 +1,5 @@
-
-<p align="center"><i>MageTh3Mage</i></p>
+<h1 align="center">MageTh3Mage</h1>
+<p align="center"><i>EST. August 2024</i></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Reverse%20Engineering-0e75b6?style=flat" alt="Reverse Engineering" />
@@ -14,7 +14,7 @@
 
 ## About
 
-19-year-old self-taught developer and IT student. Coding since August 2024. I take software and hardware apart to see how it really works, then build on what I find, from firmware to the kernel to the GPU.
+19-year-old self-taught developer and IT student. Coding since August 2024. I like to take software and hardware apart to see how it really works, then build on what I find, from firmware to the kernel to the GPU.
 
 ## What I work on
 
