@@ -74,7 +74,7 @@ Refining my SMM/DXE project.
 
 ## Note on my repos
 
-Most of my work lives in private repositories. This page is the summary.
+Most of my work is in private repositories.
 
 ## Contact
 
